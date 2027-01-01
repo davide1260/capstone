@@ -1,0 +1,68 @@
+/* Reservation section: stacked on phones */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: 2rem;
+  background: var(--peach-light);
+}
+
+/* Text and button left, image right on wider screens */
+@media (min-width: 48rem) {
+  .hero {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.hero h1 {
+  margin-top: 0;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+}
+
+.hero img {
+  width: 100%;
+  height: 26rem;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0.75rem;
+}
+
+/* Specials */
+.card {
+  display: flex;
+  flex-direction: column;
+  background: var(--white);
+  border: 1px solid var(--peach);
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+.card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1rem;
+}
+
+/* Buttons */
+.button {
+  display: inline-block;
+  margin-top: auto;
+  padding: 0.75rem 1.25rem;
+  background: var(--yellow);
+  color: var(--black);
+  border-radius: 0.5rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: var(--peach);
+}
